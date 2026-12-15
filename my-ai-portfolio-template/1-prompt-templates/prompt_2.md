@@ -27,21 +27,20 @@ The original version of the transformer architecture was proposed in the 2017 pa
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |   |   |
+
 | Gemini | before | 5 | 4 | 4 | 5  |
 | Gemini | after |  5 | 4  | 5   | 5 |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+
+| Copilot | before | 5 | 4 | 3 | 5 |
+| Copilot | after | 5 | 4 | 4 | 5 |
 
 ## Failure observed
 
 Before prompt engineering , the response is attending to the previous prompt templates in the current conversation
 ## Change made
-
+made changes in prompt and got the want solution
 ## Result after change
-Improved / No change / Worse
+Improved 
 
 ## Honest conclusion
+after changing the prompt also in some application, but it is not giving any solution which we wanted 
