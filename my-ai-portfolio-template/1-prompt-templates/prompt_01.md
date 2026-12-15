@@ -31,7 +31,7 @@ AUDIENCE: Class 8 Student
 ## Failure observed
 i have not observed any failure  in given prmpt
 ## Change made
-made cange in prompt and got th want
+made cange in prompt and got the want solution
 ## Result after change
 Improved 
 
