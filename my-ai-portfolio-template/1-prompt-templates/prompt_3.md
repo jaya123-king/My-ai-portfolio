@@ -5,7 +5,7 @@
 ## Zero shot ( before )
 ```
 Classify as complaint , query or a feedback
-"My order has not arrived"
+"My order has  arrived"
 ```
 
 ## Few shot (after)
