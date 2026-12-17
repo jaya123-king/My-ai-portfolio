@@ -1,22 +1,42 @@
-# My AI Portfolio
+# AI Skills Portfolio
 
-**Name:** 
-**Course:** Generative AI Module
-**Batch / Year:** 
+## About Me
+Hi! I am a Computer Science and Engineering student interested in programming, Artificial Intelligence, and Generative AI.
 
-## About me
-Write 2 to 3 lines about yourself.
+## Personal Details
+- **Name:** Jaya Priyan
+- **Course:** B.E. Computer Science and Engineering
+- **College:** Sathyabama Institute of Science and Technology
 
-## Skills I learned
-- 
-- 
+## Technical Skills
+- Python
+- C++
+- SQL
+- HTML & CSS
+- Basic Data Structures and Algorithms
 
-## My work
-| Day | Folder | What is inside |
-|-----|--------|----------------|
-| 1 | [day1](day1/) | Hallucination log, tool comparison |
-| 2 | [1-prompt-templates](1-prompt-templates/) | 5 best prompts, before and after, score sheet |
-| 3-4 | [2-ai-coding](2-ai-coding/) | Code the AI wrote, a bug I found and fixed |
-| 4 | [3-productivity](3-productivity/) | Summary, email, slide outline |
-| 5 | [4-mini-project](4-mini-project/) | Team project and my role |
-| 5 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed |
+## AI Tools I Use
+- ChatGPT
+- Google Gemini
+- IBM watsonx.ai
+
+## Portfolio Contents
+
+1. **README** – Personal introduction and technical skills.
+2. **Prompt Templates** – Five prompt examples with before-and-after comparisons and scores.
+3. **AI Coding** – AI-generated code, bugs identified, and fixes.
+4. **Productivity** – Document summaries, professional emails, and presentation outlines.
+5. **Individual AI Mini-Project** – A small project developed using AI tools.
+6. **Reflection** – My learning experience, challenges, and future goals.
+
+## Career Interests
+- Artificial Intelligence
+- Machine Learning
+- Software Development
+- Generative AI
+
+## Objective
+To improve my technical knowledge, develop problem-solving skills, and learn how to use AI tools effectively in real-world applications.
+
+## Conclusion
+This portfolio showcases my learning journey and practical experience with Artificial Intelligence tools and technologies
