@@ -21,20 +21,19 @@ user-message-to-classify : "My order has not arrived
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | zero |  |  |  |  |
-| ChatGPT | after |  |  |   |   |
-| Gemini | zero |  5| 5 |  5| 5  |
-| Gemini | Few |  5 | 5 | 5 | 5 |
-| Claude | zero |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | zero |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| ChatGPT | zero | 5 | 5 | 5 | 5 |
+| ChatGPT | after | 5 | 5 | 5  | 5  |
+| Gemini | zero |  5| 4 | 4 | 5  |
+| Gemini | Few |  5 | 4 | 4 | 5 |
+
+
 
 ## Failure observed
-
+some changes in explanation 
 ## Change made
-
+made changes in prompt and got the want solution
 ## Result after change
-Improved / No change / Worse
+Improved
 
 ## Honest conclusion
+after changing the prompt also in some application,but it is not giving any solution which we want
