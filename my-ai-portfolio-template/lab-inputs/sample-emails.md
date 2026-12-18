@@ -12,3 +12,18 @@ Use with: classify each as complaint, query or feedback. Reply with ONE word.
 8. "Great, another late delivery. Really impressive."
 9. "Love the product, but how do I return the extra charger?"
 10. "Please send me the invoice for last month's order."
+    ## Classification Answers
+
+1. Complaint
+2. Query
+3. Feedback
+4. Complaint
+5. Query
+6. Feedback
+7. Complaint
+8. Complaint
+9. Query
+10. Query
+
+## Conclusion
+This activity helped me understand how to classify customer support emails into complaints, queries, and feedback using AI.
