@@ -22,7 +22,7 @@ def load_prompt(name):
 
 def _chat(api_key, system, user, json_mode=False, temperature=0.4):
     client = Groq(api_key=api_key, timeout=30)
-   kwargs = {"response_format": {"type": "json_object"}} if json_mode else {}
+    kwargs = {"response_format": {"type": "json_object"}} if json_mode else {}
     if "gpt-oss" in MODEL:
         kwargs["reasoning_effort"] = "low"   # less hidden thinking, faster
     try:
