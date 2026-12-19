@@ -35,6 +35,8 @@ Hi! I am a Computer Science and Engineering student interested in programming, A
 - Software Development
 - Generative AI
 
+## Live App Url : https://my-ai-portfolio-clinic-no-show-analyzer.streamlit.app/
+
 ## Objective
 To improve my technical knowledge, develop problem-solving skills, and learn how to use AI tools effectively in real-world applications.
 
