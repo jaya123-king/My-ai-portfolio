@@ -8,7 +8,7 @@ from groq import Groq
 
 from core import SMS_LIMIT, find_medical_terms, parse_templates
 
-MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 PROMPT_DIR = Path(__file__).parent / "prompts"
 
 
@@ -22,10 +22,12 @@ def load_prompt(name):
 
 def _chat(api_key, system, user, json_mode=False, temperature=0.4):
     client = Groq(api_key=api_key, timeout=30)
-    kwargs = {"response_format": {"type": "json_object"}} if json_mode else {}
+   kwargs = {"response_format": {"type": "json_object"}} if json_mode else {}
+    if "gpt-oss" in MODEL:
+        kwargs["reasoning_effort"] = "low"   # less hidden thinking, faster
     try:
         r = client.chat.completions.create(
-            model=MODEL, temperature=temperature, max_tokens=700,
+            model=MODEL, temperature=temperature, max_tokens=2500,
             messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
             **kwargs)
     except groq.AuthenticationError:
